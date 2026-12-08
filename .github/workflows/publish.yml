@@ -31,7 +31,6 @@ jobs:
     name: Upload release to PyPI
     needs: build
     runs-on: ubuntu-latest
-    environment: pypi
     permissions:
       id-token: write
     steps:
